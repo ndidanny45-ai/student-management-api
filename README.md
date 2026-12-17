@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Management System API
 
 PHP 8.2 + MySQL/MariaDB REST API for the ITLAD701 practical assessment.
@@ -53,3 +54,7 @@ All responses are JSON and use standard status codes: 200, 201, 401, 403, 404, 4
 The implementation includes password hashing, PDO prepared statements, server-side role checks,
 unique enrollment constraints, grade validation, a database schema and a health endpoint.
 Use Postman to capture actual request/response screenshots for submission.
+=======
+# student-management-api
+Student Management System API using PHP and MySQL
+>>>>>>> ca7e79e38f7d8b8be1d68ede8e57bfeb7502e575
