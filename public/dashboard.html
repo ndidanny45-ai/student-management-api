@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Student Management Dashboard</title>
+  <style>body{font-family:Arial,sans-serif;max-width:1000px;margin:30px auto;padding:0 18px;color:#172033}input,button{padding:10px;margin:4px;border:1px solid #ccd3df;border-radius:6px}button{background:#155eef;color:white;cursor:pointer}.card{border:1px solid #e2e7ef;border-radius:10px;padding:18px;margin:14px 0;box-shadow:0 2px 8px #0000000d}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}li{margin:7px 0}.error{color:#b42318}.ok{color:#067647}@media(max-width:700px){.grid{grid-template-columns:1fr}}</style>
+</head>
+<body>
+  <h1>Student Management System</h1>
+  <div class="card"><h2>Login</h2><input id="email" type="email" value="admin@student.local"><input id="password" type="password" value="Admin@123"><button onclick="login()">Login</button><p id="message"></p></div>
+  <div class="grid"><div class="card"><h2>Students</h2><button onclick="loadStudents()">Refresh</button><ul id="students"></ul></div><div class="card"><h2>Courses</h2><button onclick="loadCourses()">Refresh</button><ul id="courses"></ul></div></div>
+  <script>
+    const api=location.origin, state={token:''};
+    const message=(text,ok=false)=>{const el=document.querySelector('#message');el.textContent=text;el.className=ok?'ok':'error'};
+    async function request(path,options={}){options.headers={...(options.headers||{}),'Content-Type':'application/json',...(state.token?{Authorization:`Bearer ${state.token}`}:{})};const r=await fetch(api+path,options);const j=await r.json();if(!r.ok)throw Error(j.message);return j.data}
+    async function login(){try{const d=await request('/auth/login',{method:'POST',body:JSON.stringify({email:email.value,password:password.value})});state.token=d.token;message(`Logged in as ${d.user.role}`,true);loadStudents();loadCourses()}catch(e){message(e.message)}}
+    async function loadStudents(){try{const data=await request('/students');students.innerHTML=data.map(s=>`<li><b>${s.student_number}</b> — ${s.full_name} (${s.department})</li>`).join('')}catch(e){students.innerHTML=`<li class="error">${e.message}</li>`}}
+    async function loadCourses(){try{const data=await request('/courses');courses.innerHTML=data.map(c=>`<li><b>${c.course_code}</b> — ${c.course_name} (${c.credits} credits)</li>`).join('')}catch(e){courses.innerHTML=`<li class="error">${e.message}</li>`}}
+  </script>
+</body>
+</html>

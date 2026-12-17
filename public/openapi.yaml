@@ -1,0 +1,129 @@
+openapi: 3.0.3
+info:
+  title: Student Management System API
+  version: 1.0.0
+servers:
+  - url: http://localhost:8000
+paths:
+  /health:
+    get:
+      summary: Check API and database health
+      responses:
+        '200':
+          description: API is healthy
+  /auth/login:
+    post:
+      summary: Authenticate a user
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, password]
+              properties:
+                email: {type: string, format: email}
+                password: {type: string}
+            example:
+              email: student01@student.local
+              password: Student@123
+      responses:
+        '200': {description: Login successful}
+        '401': {description: Invalid credentials}
+  /students:
+    get: {summary: List students, security: [{bearerAuth: []}], responses: {'200': {description: Student list}}}
+    post:
+      summary: Create a student (administrator)
+      security: [{bearerAuth: []}]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [full_name, email, password, student_number, department, level]
+              properties:
+                full_name: {type: string}
+                email: {type: string, format: email}
+                password: {type: string}
+                student_number: {type: string}
+                department: {type: string}
+                level: {type: string}
+            example:
+              full_name: Swagger Test Student
+              email: swagger.student@student.local
+              password: Student@123
+              student_number: STU-SWAGGER-001
+              department: Information Technology
+              level: Level 7
+      responses: {'201': {description: Created}, '403': {description: Forbidden}}
+  /courses:
+    get: {summary: List courses, security: [{bearerAuth: []}], responses: {'200': {description: Course list}}}
+    post:
+      summary: Create a course (administrator)
+      security: [{bearerAuth: []}]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [course_code, course_name, credits]
+              properties:
+                course_code: {type: string}
+                course_name: {type: string}
+                description: {type: string}
+                credits: {type: integer, minimum: 1, maximum: 30}
+            example:
+              course_code: SWAGGER-101
+              course_name: Swagger Testing
+              description: Demo course for testing
+              credits: 3
+      responses: {'201': {description: Created}, '403': {description: Forbidden}}
+  /enrollments:
+    get: {summary: List permitted enrollments, security: [{bearerAuth: []}], responses: {'200': {description: Enrollment list}}}
+    post:
+      summary: Enroll a student
+      security: [{bearerAuth: []}]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [student_id, course_id]
+              properties:
+                student_id: {type: integer}
+                course_id: {type: integer}
+            example:
+              student_id: 3
+              course_id: 1
+      responses: {'201': {description: Created}, '409': {description: Duplicate enrollment}}
+  /grades:
+    get: {summary: List permitted grades, security: [{bearerAuth: []}], responses: {'200': {description: Grade list}}}
+    post:
+      summary: Create or update a grade
+      security: [{bearerAuth: []}]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [enrollment_id, score]
+              properties:
+                enrollment_id: {type: integer}
+                score: {type: number, minimum: 0, maximum: 100}
+                remarks: {type: string}
+            example:
+              enrollment_id: 1
+              score: 85
+              remarks: Good test result
+      responses: {'201': {description: Saved}, '422': {description: Invalid score}}
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: opaque
+      description: Execute POST /auth/login first, then paste only data.token here. Swagger adds Bearer automatically.
