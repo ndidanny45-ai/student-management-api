@@ -64,6 +64,39 @@ if (($parts[0] ?? null)==='courses') { Auth::requireUser();$id=idPart($parts);if
 
 if (($parts[0] ?? null)==='enrollments') { $user=Auth::requireUser();$id=idPart($parts);if($method==='GET'){ $sql='SELECT e.*,s.student_number,u.full_name,c.course_code,c.course_name FROM enrollments e JOIN students s ON s.id=e.student_id JOIN users u ON u.id=s.user_id JOIN courses c ON c.id=e.course_id';$params=[];if($user['role']==='student'){$sql.=' WHERE s.user_id=?';$params[]=$user['id'];}$sql.=' ORDER BY e.id DESC';Api::json(rows($sql,$params));}if($method==='POST'){Auth::requireUser(['administrator','teacher']);Api::requireFields($body,['student_id','course_id']);try{$db->prepare('INSERT INTO enrollments(student_id,course_id) VALUES(?,?)')->execute([$body['student_id'],$body['course_id']]);Api::json(row('SELECT * FROM enrollments WHERE id=?',[$db->lastInsertId()]),201,'Enrollment created successfully.');}catch(PDOException $e){Api::json(null,str_contains($e->getMessage(),'Duplicate')?409:422,str_contains($e->getMessage(),'Duplicate')?'Student is already enrolled in this course.':'Invalid student or course.');}}}
 
-if (($parts[0] ?? null)==='grades') { $user=Auth::requireUser();$id=idPart($parts);if($method==='GET'){ $sql='SELECT g.*,e.student_id,e.course_id,s.student_number,u.full_name,c.course_code,c.course_name FROM grades g JOIN enrollments e ON e.id=g.enrollment_id JOIN students s ON s.id=e.student_id JOIN users u ON u.id=s.user_id JOIN courses c ON c.id=e.course_id';$params=[];if($user['role']==='student'){$sql.=' WHERE s.user_id=?';$params[]=$user['id'];}if($id){$sql.=($params?' AND':' WHERE').' g.id=?';$params[]=$id;}Api::json(rows($sql,$params));}if(in_array($method,['POST','PUT'],true)){Auth::requireUser(['administrator','teacher']);Api::requireFields($body,['enrollment_id','score']);if(!is_numeric($body['score'])||(float)$body['score']<0||(float)$body['score']>100)Api::json(null,422,'Score must be between 0 and 100.');if($method==='POST'){$db->prepare('INSERT INTO grades(enrollment_id,score,remarks) VALUES(?,?,?) ON DUPLICATE KEY UPDATE score=VALUES(score),remarks=VALUES(remarks)')->execute([$body['enrollment_id'],$body['score'],$body['remarks']??null]);Api::json(row('SELECT * FROM grades WHERE enrollment_id=?',[$body['enrollment_id']]),201,'Grade saved successfully.');}$db->prepare('UPDATE grades SET score=?,remarks=? WHERE id=?')->execute([$body['score'],$body['remarks']??null,$id]);Api::json(row('SELECT * FROM grades WHERE id=?',[$id]),200,'Grade updated successfully.');}}
+if (($parts[0] ?? null) === 'grades') {
+    $user = Auth::requireUser();
+    $id = idPart($parts);
+
+    if ($method === 'GET') {
+        $sql = 'SELECT g.*,e.student_id,e.course_id,s.student_number,u.full_name,c.course_code,c.course_name FROM grades g JOIN enrollments e ON e.id=g.enrollment_id JOIN students s ON s.id=e.student_id JOIN users u ON u.id=s.user_id JOIN courses c ON c.id=e.course_id';
+        $params = [];
+        if ($user['role'] === 'student') { $sql .= ' WHERE s.user_id=?'; $params[] = $user['id']; }
+        if ($id) { $sql .= ($params ? ' AND' : ' WHERE') . ' g.id=?'; $params[] = $id; }
+        Api::json(rows($sql, $params));
+    }
+
+    if (in_array($method, ['POST', 'PUT'], true)) {
+        Auth::requireUser(['administrator', 'teacher']);
+        Api::requireFields($body, ['enrollment_id', 'score']);
+        if (!is_numeric($body['score']) || (float)$body['score'] < 0 || (float)$body['score'] > 100) {
+            Api::json(null, 422, 'Score must be between 0 and 100.');
+        }
+
+        if (!row('SELECT id FROM enrollments WHERE id=?', [$body['enrollment_id']])) {
+            Api::json(null, 422, 'Enrollment not found. Create the enrollment before saving a grade.');
+        }
+
+        if ($method === 'POST') {
+            $db->prepare('INSERT INTO grades(enrollment_id,score,remarks) VALUES(?,?,?) ON DUPLICATE KEY UPDATE score=VALUES(score),remarks=VALUES(remarks)')
+                ->execute([$body['enrollment_id'], $body['score'], $body['remarks'] ?? null]);
+            Api::json(row('SELECT * FROM grades WHERE enrollment_id=?', [$body['enrollment_id']]), 201, 'Grade saved successfully.');
+        }
+
+        if (!$id || !row('SELECT id FROM grades WHERE id=?', [$id])) Api::json(null, 404, 'Grade not found.');
+        $db->prepare('UPDATE grades SET score=?,remarks=? WHERE id=?')->execute([$body['score'], $body['remarks'] ?? null, $id]);
+        Api::json(row('SELECT * FROM grades WHERE id=?', [$id]), 200, 'Grade updated successfully.');
+    }
+}
 
 Api::json(null,404,'Endpoint not found.');

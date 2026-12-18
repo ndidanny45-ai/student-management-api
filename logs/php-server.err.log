@@ -1,301 +1,154 @@
-[Thu Dec 17 11:53:54 2026] PHP 8.2.12 Development Server (http://localhost:8000) started
-[Thu Dec 17 11:53:59 2026] [::1]:59198 Accepted
-[Thu Dec 17 11:53:59 2026] [::1]:59198 [200]: GET /health
-[Thu Dec 17 11:53:59 2026] [::1]:59198 Closing
-[Thu Dec 17 11:55:28 2026] [::1]:49670 Accepted
-[Thu Dec 17 11:55:28 2026] [::1]:49670 [200]: GET /swagger.html
-[Thu Dec 17 11:55:28 2026] [::1]:49670 Closing
-[Thu Dec 17 11:55:28 2026] [::1]:57231 Accepted
-[Thu Dec 17 11:55:28 2026] [::1]:57231 [200]: GET /openapi.yaml
-[Thu Dec 17 11:55:28 2026] [::1]:57231 Closing
-[Thu Dec 17 11:55:42 2026] [::1]:56100 Accepted
-[Thu Dec 17 11:55:42 2026] [::1]:56100 [200]: GET /health
-[Thu Dec 17 11:55:42 2026] [::1]:56100 Closing
-[Thu Dec 17 11:56:15 2026] [::1]:55614 Accepted
-[Thu Dec 17 11:56:15 2026] [::1]:55614 [401]: POST /auth/login
-[Thu Dec 17 11:56:15 2026] [::1]:55614 Closing
-[Thu Dec 17 11:57:04 2026] [::1]:61539 Accepted
-[Thu Dec 17 11:57:04 2026] [::1]:61539 [400]: POST /auth/login
-[Thu Dec 17 11:57:04 2026] [::1]:61539 Closing
-[Thu Dec 17 11:58:33 2026] [::1]:55322 Accepted
-[Thu Dec 17 11:58:33 2026] [::1]:55322 [400]: POST /auth/login
-[Thu Dec 17 11:58:33 2026] [::1]:55322 Closing
-[Thu Dec 17 11:58:52 2026] [::1]:53501 Accepted
-[Thu Dec 17 11:58:52 2026] [::1]:53501 [200]: GET /openapi.yaml
-[Thu Dec 17 11:58:52 2026] [::1]:53501 Closing
-[Thu Dec 17 12:01:06 2026] [::1]:49914 Accepted
-[Thu Dec 17 12:01:06 2026] [::1]:49914 [400]: POST /auth/login
-[Thu Dec 17 12:01:06 2026] [::1]:49914 Closing
-[Thu Dec 17 12:01:27 2026] [::1]:52739 Accepted
-[Thu Dec 17 12:01:27 2026] [::1]:52739 [200]: GET /swagger.html
-[Thu Dec 17 12:01:27 2026] [::1]:52739 Closing
-[Thu Dec 17 12:01:28 2026] [::1]:61669 Accepted
-[Thu Dec 17 12:01:28 2026] [::1]:61669 [200]: GET /openapi.yaml
-[Thu Dec 17 12:01:28 2026] [::1]:61669 Closing
-[Thu Dec 17 12:01:43 2026] [::1]:52193 Accepted
-[Thu Dec 17 12:01:44 2026] [::1]:52193 [200]: POST /auth/login
-[Thu Dec 17 12:01:44 2026] [::1]:52193 Closing
-[Thu Dec 17 12:02:47 2026] [::1]:60903 Accepted
-[Thu Dec 17 12:02:47 2026] [::1]:60903 [200]: POST /auth/login
-[Thu Dec 17 12:02:47 2026] [::1]:60903 Closing
-[Thu Dec 17 12:03:32 2026] [::1]:59906 Accepted
-[Thu Dec 17 12:03:32 2026] [::1]:59906 [401]: GET /students
-[Thu Dec 17 12:03:32 2026] [::1]:59906 Closing
-[Thu Dec 17 12:07:32 2026] [::1]:49702 Accepted
-[Thu Dec 17 12:07:32 2026] [::1]:49702 [200]: GET /swagger.html
-[Thu Dec 17 12:07:32 2026] [::1]:49702 Closing
-[Thu Dec 17 12:07:33 2026] [::1]:60405 Accepted
-[Thu Dec 17 12:07:33 2026] [::1]:60405 [200]: GET /openapi.yaml
-[Thu Dec 17 12:07:33 2026] [::1]:60405 Closing
-[Thu Dec 17 12:07:39 2026] [::1]:60663 Accepted
-[Thu Dec 17 12:07:39 2026] [::1]:60663 [200]: POST /auth/login
-[Thu Dec 17 12:07:39 2026] [::1]:60663 Closing
-[Thu Dec 17 12:08:01 2026] [::1]:52608 Accepted
-[Thu Dec 17 12:08:01 2026] [::1]:52608 [200]: POST /auth/login
-[Thu Dec 17 12:08:01 2026] [::1]:52608 Closing
-[Thu Dec 17 12:08:35 2026] [::1]:53666 Accepted
-[Thu Dec 17 12:08:35 2026] [::1]:53666 [400]: POST /grades
-[Thu Dec 17 12:08:35 2026] [::1]:53666 Closing
-[Thu Dec 17 12:08:47 2026] [::1]:53918 Accepted
-[Thu Dec 17 12:08:47 2026] [::1]:53918 [400]: POST /grades
-[Thu Dec 17 12:08:47 2026] [::1]:53918 Closing
-[Thu Dec 17 12:10:34 2026] [::1]:49364 Accepted
-[Thu Dec 17 12:10:34 2026] [::1]:49364 [200]: GET /swagger.html
-[Thu Dec 17 12:10:34 2026] [::1]:49364 Closing
-[Thu Dec 17 12:10:34 2026] [::1]:56123 Accepted
-[Thu Dec 17 12:10:34 2026] [::1]:56123 [200]: GET /openapi.yaml
-[Thu Dec 17 12:10:34 2026] [::1]:56123 Closing
-[Thu Dec 17 12:10:41 2026] [::1]:60185 Accepted
-[Thu Dec 17 12:10:41 2026] [::1]:60185 [401]: POST /grades
-[Thu Dec 17 12:10:41 2026] [::1]:60185 Closing
-[Thu Dec 17 12:14:25 2026] [::1]:55790 Accepted
-[Thu Dec 17 12:14:25 2026] [::1]:55790 [200]: GET /swagger.html
-[Thu Dec 17 12:14:25 2026] [::1]:55790 Closing
-[Thu Dec 17 12:14:26 2026] [::1]:52899 Accepted
-[Thu Dec 17 12:14:26 2026] [::1]:52899 [200]: GET /openapi.yaml
-[Thu Dec 17 12:14:26 2026] [::1]:52899 Closing
-[Thu Dec 17 12:16:01 2026] [::1]:59459 Accepted
-[Thu Dec 17 12:16:01 2026] [::1]:59459 [200]: GET /swagger.html
-[Thu Dec 17 12:16:01 2026] [::1]:59459 Closing
-[Thu Dec 17 12:16:01 2026] [::1]:59148 Accepted
-[Thu Dec 17 12:16:01 2026] [::1]:59148 [200]: GET /openapi.yaml
-[Thu Dec 17 12:16:01 2026] [::1]:59148 Closing
-[Thu Dec 17 12:16:14 2026] [::1]:51233 Accepted
-[Thu Dec 17 12:16:14 2026] [::1]:51233 [200]: POST /auth/login
-[Thu Dec 17 12:16:14 2026] [::1]:51233 Closing
-[Thu Dec 17 12:18:11 2026] [::1]:54889 Accepted
-[Thu Dec 17 12:18:11 2026] [::1]:54889 [401]: POST /students
-[Thu Dec 17 12:18:11 2026] [::1]:54889 Closing
-[Thu Dec 17 12:19:42 2026] [::1]:56174 Accepted
-[Thu Dec 17 12:19:42 2026] [::1]:56174 [200]: POST /auth/login
-[Thu Dec 17 12:19:42 2026] [::1]:56174 Closing
-[Thu Dec 17 12:20:40 2026] [::1]:55799 Accepted
-[Thu Dec 17 12:20:40 2026] [::1]:55799 [200]: GET /swagger.html
-[Thu Dec 17 12:20:40 2026] [::1]:55799 Closing
-[Thu Dec 17 12:20:41 2026] [::1]:60810 Accepted
-[Thu Dec 17 12:20:41 2026] [::1]:60810 [200]: GET /openapi.yaml
-[Thu Dec 17 12:20:41 2026] [::1]:60810 Closing
-[Thu Dec 17 12:20:50 2026] [::1]:50222 Accepted
-[Thu Dec 17 12:20:50 2026] [::1]:50222 [401]: POST /students
-[Thu Dec 17 12:20:50 2026] [::1]:50222 Closing
-[Thu Dec 17 12:31:15 2026] [::1]:59705 Accepted
-[Thu Dec 17 12:31:15 2026] [::1]:64964 Accepted
-[Thu Dec 17 12:31:15 2026] [::1]:59705 [200]: GET /swagger.html
-[Thu Dec 17 12:31:15 2026] [::1]:59705 Closing
-[Thu Dec 17 12:31:18 2026] [::1]:64964 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__9ac670ab_30c7_4d18_8004_ade851a6f639__0
-[Thu Dec 17 12:31:18 2026] [::1]:64964 Closing
-[Thu Dec 17 12:31:18 2026] [::1]:58891 Accepted
-[Thu Dec 17 12:31:18 2026] [::1]:58891 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__6c84c815_3200_4bac_9b48_4211057ff039__1
-[Thu Dec 17 12:31:18 2026] [::1]:58891 Closing
-[Thu Dec 17 12:31:18 2026] [::1]:57496 Accepted
-[Thu Dec 17 12:31:18 2026] [::1]:57496 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__fe76af49_47fa_49ea_b76a_276449789a6e__2
-[Thu Dec 17 12:31:18 2026] [::1]:57496 Closing
-[Thu Dec 17 12:31:18 2026] [::1]:58600 Accepted
-[Thu Dec 17 12:31:18 2026] [::1]:58600 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__d3296735_aaee_4ccc_8dba_a7d125cf6035__3
-[Thu Dec 17 12:31:18 2026] [::1]:58600 Closing
-[Thu Dec 17 12:31:18 2026] [::1]:57358 Accepted
-[Thu Dec 17 12:31:18 2026] [::1]:57358 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__6554b3a5_9a89_4850_a156_1531f878fd87__4
-[Thu Dec 17 12:31:18 2026] [::1]:57358 Closing
-[Thu Dec 17 12:31:18 2026] [::1]:54655 Accepted
-[Thu Dec 17 12:31:18 2026] [::1]:54655 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__ae52c457_ce3c_4465_8cbe_6c0c40f84366__5
-[Thu Dec 17 12:31:18 2026] [::1]:54655 Closing
-[Thu Dec 17 12:31:19 2026] [::1]:62750 Accepted
-[Thu Dec 17 12:31:19 2026] [::1]:62750 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__5058a425_db4a_41f3_b0c9_45d5c29936b1__0
-[Thu Dec 17 12:31:19 2026] [::1]:62750 Closing
-[Thu Dec 17 12:31:19 2026] [::1]:63357 Accepted
-[Thu Dec 17 12:31:19 2026] [::1]:63357 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__ded95218_b34f_45e1_9e9b_93f89bbf37d5__1
-[Thu Dec 17 12:31:19 2026] [::1]:63357 Closing
-[Thu Dec 17 12:31:19 2026] [::1]:59923 Accepted
-[Thu Dec 17 12:31:19 2026] [::1]:59923 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__8e352c7c_11b6_40f3_aa05_faff6d1f55f1__2
-[Thu Dec 17 12:31:19 2026] [::1]:59923 Closing
-[Thu Dec 17 12:31:19 2026] [::1]:56149 Accepted
-[Thu Dec 17 12:31:19 2026] [::1]:56149 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__e652511f_c015_4edf_9789_cbdc349d1c4b__0
-[Thu Dec 17 12:31:19 2026] [::1]:56149 Closing
-[Thu Dec 17 12:31:19 2026] [::1]:63779 Accepted
-[Thu Dec 17 12:31:19 2026] [::1]:63779 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__dbc73ab8_f32d_4225_b848_7dc695b9abf0__1
-[Thu Dec 17 12:31:19 2026] [::1]:63779 Closing
-[Thu Dec 17 12:31:19 2026] [::1]:61266 Accepted
-[Thu Dec 17 12:31:19 2026] [::1]:61266 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__e91511fd_51ea_4ec3_9bbf_67aefcccf717__2
-[Thu Dec 17 12:31:19 2026] [::1]:61266 Closing
-[Thu Dec 17 12:31:19 2026] [::1]:61538 Accepted
-[Thu Dec 17 12:31:19 2026] [::1]:61538 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__849e6053_c9bf_45bc_b140_6c9e0ae2bfb2__0
-[Thu Dec 17 12:31:19 2026] [::1]:61538 Closing
-[Thu Dec 17 12:31:19 2026] [::1]:55152 Accepted
-[Thu Dec 17 12:31:19 2026] [::1]:55152 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__bd9560bd_9bf1_4290_83e9_e37915c3a83d__1
-[Thu Dec 17 12:31:19 2026] [::1]:55152 Closing
-[Thu Dec 17 12:31:19 2026] [::1]:57977 Accepted
-[Thu Dec 17 12:31:19 2026] [::1]:57977 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__6467f891_611f_419f_8f15_a9624dc1ca18__2
-[Thu Dec 17 12:31:19 2026] [::1]:57977 Closing
-[Thu Dec 17 12:31:19 2026] [::1]:60619 Accepted
-[Thu Dec 17 12:31:19 2026] [::1]:60619 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__d1bea44c_6b69_4ddd_a6e3_1b64a44e1578__0
-[Thu Dec 17 12:31:19 2026] [::1]:60619 Closing
-[Thu Dec 17 12:31:19 2026] [::1]:56137 Accepted
-[Thu Dec 17 12:31:19 2026] [::1]:56137 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__8c7a6b16_bccf_43e0_ab5d_4d0dd7a358ba__1
-[Thu Dec 17 12:31:19 2026] [::1]:56137 Closing
-[Thu Dec 17 12:31:19 2026] [::1]:62550 Accepted
-[Thu Dec 17 12:31:19 2026] [::1]:62550 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__64a662e5_e20c_464b_84f1_fda93a5bab1f__2
-[Thu Dec 17 12:31:19 2026] [::1]:62550 Closing
-[Thu Dec 17 12:31:20 2026] [::1]:51948 Accepted
-[Thu Dec 17 12:31:20 2026] [::1]:51948 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__04ed62e8_1731_4cdf_bdc8_6e7127a0bcc7__0
-[Thu Dec 17 12:31:20 2026] [::1]:51948 Closing
-[Thu Dec 17 12:31:20 2026] [::1]:49783 Accepted
-[Thu Dec 17 12:31:20 2026] [::1]:49783 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__ce11590b_42a1_40d3_a163_c0d7e5d54cc1__1
-[Thu Dec 17 12:31:20 2026] [::1]:49783 Closing
-[Thu Dec 17 12:31:20 2026] [::1]:49830 Accepted
-[Thu Dec 17 12:31:20 2026] [::1]:49830 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__dff0e495_771b_4942_bcbd_2544b6063904__2
-[Thu Dec 17 12:31:20 2026] [::1]:49830 Closing
-[Thu Dec 17 12:31:20 2026] [::1]:60359 Accepted
-[Thu Dec 17 12:31:20 2026] [::1]:60359 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__526698e9_f516_4c0b_979e_cfd2d3469aae__0
-[Thu Dec 17 12:31:20 2026] [::1]:60359 Closing
-[Thu Dec 17 12:31:20 2026] [::1]:58637 Accepted
-[Thu Dec 17 12:31:20 2026] [::1]:55273 Accepted
-[Thu Dec 17 12:31:20 2026] [::1]:58637 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__bca5e4ba_2251_4ea9_ac08_96fd9eec4918__1
-[Thu Dec 17 12:31:20 2026] [::1]:58637 Closing
-[Thu Dec 17 12:31:20 2026] [::1]:55273 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__98a38a21_551c_4f45_b08f_0c299f6331ce__2
-[Thu Dec 17 12:31:20 2026] [::1]:55273 Closing
-[Thu Dec 17 12:31:22 2026] [::1]:55348 Accepted
-[Thu Dec 17 12:31:22 2026] [::1]:55348 [200]: GET /openapi.yaml
-[Thu Dec 17 12:31:22 2026] [::1]:55348 Closing
-[Thu Dec 17 12:31:32 2026] [::1]:61774 Accepted
-[Thu Dec 17 12:31:32 2026] [::1]:61774 [200]: GET /health
-[Thu Dec 17 12:31:32 2026] [::1]:61774 Closing
-[Thu Dec 17 12:31:57 2026] [::1]:63947 Accepted
-[Thu Dec 17 12:31:58 2026] [::1]:63947 [200]: POST /auth/login
-[Thu Dec 17 12:31:58 2026] [::1]:63947 Closing
-[Thu Dec 17 12:34:04 2026] [::1]:50123 Accepted
-[Thu Dec 17 12:34:04 2026] [::1]:50123 [403]: POST /students
-[Thu Dec 17 12:34:04 2026] [::1]:50123 Closing
-[Thu Dec 17 12:34:06 2026] [::1]:57831 Accepted
-[Thu Dec 17 12:34:06 2026] [::1]:57831 [403]: POST /students
-[Thu Dec 17 12:34:06 2026] [::1]:57831 Closing
-[Thu Dec 17 12:37:49 2026] [::1]:56937 Accepted
-[Thu Dec 17 12:37:49 2026] [::1]:56937 [401]: POST /students
-[Thu Dec 17 12:37:49 2026] [::1]:56937 Closing
-[Thu Dec 17 12:38:51 2026] [::1]:56980 Accepted
-[Thu Dec 17 12:38:51 2026] [::1]:56980 [200]: POST /auth/login
-[Thu Dec 17 12:38:51 2026] [::1]:56980 Closing
-[Thu Dec 17 12:39:20 2026] [::1]:63714 Accepted
-[Thu Dec 17 12:39:20 2026] [::1]:63714 [201]: POST /students
-[Thu Dec 17 12:39:20 2026] [::1]:63714 Closing
-[Thu Dec 17 13:13:37 2026] [::1]:57897 Accepted
-[Thu Dec 17 13:13:37 2026] [::1]:57897 [200]: GET /courses
-[Thu Dec 17 13:13:37 2026] [::1]:57897 Closing
-[Thu Dec 17 13:15:36 2026] [::1]:60854 Accepted
-[Thu Dec 17 13:15:36 2026] [::1]:60854 [403]: POST /courses
-[Thu Dec 17 13:15:36 2026] [::1]:60854 Closing
-[Thu Dec 17 13:17:20 2026] [::1]:59336 Accepted
-[Thu Dec 17 13:17:21 2026] [::1]:59336 [200]: POST /auth/login
-[Thu Dec 17 13:17:21 2026] [::1]:59336 Closing
-[Thu Dec 17 13:18:02 2026] [::1]:56624 Accepted
-[Thu Dec 17 13:18:02 2026] [::1]:56624 [201]: POST /courses
-[Thu Dec 17 13:18:02 2026] [::1]:56624 Closing
-[Thu Dec 17 13:40:38 2026] [::1]:52609 Accepted
-[Thu Dec 17 13:40:38 2026] [::1]:54878 Accepted
-[Thu Dec 17 13:40:38 2026] [::1]:52609 [200]: GET /swagger.html
-[Thu Dec 17 13:40:38 2026] [::1]:52609 Closing
-[Thu Dec 17 13:40:41 2026] [::1]:54878 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__0717b7c7_618d_4434_bf6c_4a5988cb9dad__0
-[Thu Dec 17 13:40:41 2026] [::1]:54878 Closing
-[Thu Dec 17 13:40:41 2026] [::1]:52984 Accepted
-[Thu Dec 17 13:40:41 2026] [::1]:52984 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__9c75eddf_8536_4fcf_80ee_b0bea8357110__1
-[Thu Dec 17 13:40:41 2026] [::1]:52984 Closing
-[Thu Dec 17 13:40:41 2026] [::1]:59349 Accepted
-[Thu Dec 17 13:40:41 2026] [::1]:59349 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__79c283b5_b0f6_4b34_84d5_cc7d4cc8103a__2
-[Thu Dec 17 13:40:41 2026] [::1]:59349 Closing
-[Thu Dec 17 13:40:41 2026] [::1]:65031 Accepted
-[Thu Dec 17 13:40:41 2026] [::1]:65031 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__3e6a650a_efa5_43c2_8411_29f1cac4cc21__3
-[Thu Dec 17 13:40:41 2026] [::1]:65031 Closing
-[Thu Dec 17 13:40:41 2026] [::1]:55203 Accepted
-[Thu Dec 17 13:40:41 2026] [::1]:55203 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__f87fe2f4_ead7_462c_aef3_b5a608688bce__4
-[Thu Dec 17 13:40:41 2026] [::1]:55203 Closing
-[Thu Dec 17 13:40:41 2026] [::1]:56666 Accepted
-[Thu Dec 17 13:40:41 2026] [::1]:56666 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__8e39e94e_722b_411d_915b_71b27be131f7__5
-[Thu Dec 17 13:40:41 2026] [::1]:56666 Closing
-[Thu Dec 17 13:40:42 2026] [::1]:58572 Accepted
-[Thu Dec 17 13:40:42 2026] [::1]:58572 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__bc0c93f5_c04f_42be_8102_8c1cc69d34dc__0
-[Thu Dec 17 13:40:42 2026] [::1]:58572 Closing
-[Thu Dec 17 13:40:42 2026] [::1]:49837 Accepted
-[Thu Dec 17 13:40:42 2026] [::1]:49837 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__721eb3b2_e014_4399_8070_40409b3ed2bf__1
-[Thu Dec 17 13:40:42 2026] [::1]:49837 Closing
-[Thu Dec 17 13:40:42 2026] [::1]:52719 Accepted
-[Thu Dec 17 13:40:42 2026] [::1]:52719 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__92ebc9c8_b8ed_4c01_80d3_1dec24d397dc__2
-[Thu Dec 17 13:40:42 2026] [::1]:52719 Closing
-[Thu Dec 17 13:40:42 2026] [::1]:54088 Accepted
-[Thu Dec 17 13:40:42 2026] [::1]:54088 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__8c9dba7a_376c_47af_8e68_0ccc4d1226ee__0
-[Thu Dec 17 13:40:42 2026] [::1]:54088 Closing
-[Thu Dec 17 13:40:42 2026] [::1]:57024 Accepted
-[Thu Dec 17 13:40:42 2026] [::1]:57024 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__53c7d61a_7b7b_4d19_bda9_ac1a78b4702b__1
-[Thu Dec 17 13:40:42 2026] [::1]:57024 Closing
-[Thu Dec 17 13:40:42 2026] [::1]:57304 Accepted
-[Thu Dec 17 13:40:42 2026] [::1]:57304 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__24d9c2b5_b545_41de_a822_3c3bc9363c5f__2
-[Thu Dec 17 13:40:42 2026] [::1]:57304 Closing
-[Thu Dec 17 13:40:42 2026] [::1]:49670 Accepted
-[Thu Dec 17 13:40:42 2026] [::1]:49670 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__07304707_a734_4672_bfe7_0a7bad59902d__0
-[Thu Dec 17 13:40:42 2026] [::1]:49670 Closing
-[Thu Dec 17 13:40:42 2026] [::1]:54484 Accepted
-[Thu Dec 17 13:40:42 2026] [::1]:54484 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__fb0e610b_b4a3_44fa_b80d_fda574dea8c6__1
-[Thu Dec 17 13:40:42 2026] [::1]:54484 Closing
-[Thu Dec 17 13:40:42 2026] [::1]:56174 Accepted
-[Thu Dec 17 13:40:42 2026] [::1]:56174 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__72dfd3e7_7a63_4dd5_a13e_4a256cf8eeb5__2
-[Thu Dec 17 13:40:42 2026] [::1]:56174 Closing
-[Thu Dec 17 13:40:43 2026] [::1]:58687 Accepted
-[Thu Dec 17 13:40:43 2026] [::1]:58687 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__730e4846_0163_4896_8816_20ba5f2929bf__0
-[Thu Dec 17 13:40:43 2026] [::1]:58687 Closing
-[Thu Dec 17 13:40:43 2026] [::1]:57078 Accepted
-[Thu Dec 17 13:40:43 2026] [::1]:57078 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__6b6927eb_c427_411f_a20f_097701cec702__1
-[Thu Dec 17 13:40:43 2026] [::1]:57078 Closing
-[Thu Dec 17 13:40:43 2026] [::1]:61654 Accepted
-[Thu Dec 17 13:40:43 2026] [::1]:61654 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__5c27d7fa_e813_41ea_8324_56d675a2e7e0__2
-[Thu Dec 17 13:40:43 2026] [::1]:61654 Closing
-[Thu Dec 17 13:40:43 2026] [::1]:51271 Accepted
-[Thu Dec 17 13:40:43 2026] [::1]:51271 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__68323cec_743e_4fd6_9844_caa1ef26796e__0
-[Thu Dec 17 13:40:43 2026] [::1]:51271 Closing
-[Thu Dec 17 13:40:43 2026] [::1]:50827 Accepted
-[Thu Dec 17 13:40:43 2026] [::1]:50827 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__586339e9_8dba_4a78_acea_291f2bcb56d3__1
-[Thu Dec 17 13:40:43 2026] [::1]:50827 Closing
-[Thu Dec 17 13:40:43 2026] [::1]:55970 Accepted
-[Thu Dec 17 13:40:43 2026] [::1]:55970 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__20bf1d66_00fa_4e46_a7bf_175dc196ef4b__2
-[Thu Dec 17 13:40:43 2026] [::1]:55970 Closing
-[Thu Dec 17 13:40:43 2026] [::1]:56161 Accepted
-[Thu Dec 17 13:40:43 2026] [::1]:56161 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__8f250129_7040_4a38_93ca_c28c7160016e__0
-[Thu Dec 17 13:40:43 2026] [::1]:56161 Closing
-[Thu Dec 17 13:40:43 2026] [::1]:56774 Accepted
-[Thu Dec 17 13:40:43 2026] [::1]:56774 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__b995f471_6d9f_41cd_8987_34cff5fc60c2__1
-[Thu Dec 17 13:40:43 2026] [::1]:56774 Closing
-[Thu Dec 17 13:40:43 2026] [::1]:50570 Accepted
-[Thu Dec 17 13:40:43 2026] [::1]:50570 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__5bb23f0f_bc90_4feb_85dc_00999339abb1__2
-[Thu Dec 17 13:40:43 2026] [::1]:50570 Closing
-[Thu Dec 17 13:40:45 2026] [::1]:53023 Accepted
-[Thu Dec 17 13:40:45 2026] [::1]:53023 [200]: GET /openapi.yaml
-[Thu Dec 17 13:40:45 2026] [::1]:53023 Closing
-[Thu Dec 17 13:44:39 2026] [::1]:60909 Accepted
-[Thu Dec 17 13:44:39 2026] [::1]:60909 [200]: GET /health
-[Thu Dec 17 13:44:39 2026] [::1]:60909 Closing
-[Thu Dec 17 13:49:12 2026] [::1]:52407 Accepted
-[Thu Dec 17 13:49:12 2026] [::1]:52407 [401]: GET /students
-[Thu Dec 17 13:49:12 2026] [::1]:52407 Closing
-[Thu Dec 17 13:49:49 2026] [::1]:63945 Accepted
-[Thu Dec 17 13:49:49 2026] [::1]:63945 [200]: POST /auth/login
-[Thu Dec 17 13:49:49 2026] [::1]:63945 Closing
-[Thu Dec 17 13:50:20 2026] [::1]:64900 Accepted
-[Thu Dec 17 13:50:20 2026] [::1]:64900 [200]: GET /students
-[Thu Dec 17 13:50:20 2026] [::1]:64900 Closing
+[Fri Dec 18 08:43:10 2026] PHP 8.2.12 Development Server (http://localhost:8000) started
+[Fri Dec 18 08:43:32 2026] [::1]:61089 Accepted
+[Fri Dec 18 08:43:32 2026] [::1]:61089 [200]: GET /health
+[Fri Dec 18 08:43:32 2026] [::1]:61089 Closing
+[Fri Dec 18 08:43:36 2026] [::1]:57813 Accepted
+[Fri Dec 18 08:43:36 2026] [::1]:57813 [200]: GET /swagger.html
+[Fri Dec 18 08:43:36 2026] [::1]:57813 Closing
+[Fri Dec 18 08:43:38 2026] [::1]:57508 Accepted
+[Fri Dec 18 08:43:38 2026] [::1]:57508 [200]: GET /openapi.yaml
+[Fri Dec 18 08:43:38 2026] [::1]:57508 Closing
+[Fri Dec 18 08:43:38 2026] [::1]:56211 Accepted
+[Fri Dec 18 08:43:38 2026] [::1]:56211 [404]: GET /favicon.ico - No such file or directory
+[Fri Dec 18 08:43:38 2026] [::1]:56211 Closing
+[Fri Dec 18 08:43:47 2026] [::1]:59705 Accepted
+[Fri Dec 18 08:43:47 2026] [::1]:59705 [200]: GET /swagger.html
+[Fri Dec 18 08:43:47 2026] [::1]:59705 Closing
+[Fri Dec 18 08:43:48 2026] [::1]:60056 Accepted
+[Fri Dec 18 08:43:48 2026] [::1]:60056 [200]: GET /openapi.yaml
+[Fri Dec 18 08:43:48 2026] [::1]:60056 Closing
+[Fri Dec 18 08:44:11 2026] [::1]:61063 Accepted
+[Fri Dec 18 08:44:11 2026] [::1]:61063 [200]: GET /swagger.html
+[Fri Dec 18 08:44:11 2026] [::1]:61063 Closing
+[Fri Dec 18 08:44:17 2026] [::1]:54911 Accepted
+[Fri Dec 18 08:44:17 2026] [::1]:54911 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__b000ea8b_9f1c_448f_a972_5c1211728b4d__0
+[Fri Dec 18 08:44:17 2026] [::1]:54911 Closing
+[Fri Dec 18 08:44:17 2026] [::1]:64552 Accepted
+[Fri Dec 18 08:44:17 2026] [::1]:64552 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__cb5a613f_401f_44e6_9af1_d5877910d46b__1
+[Fri Dec 18 08:44:17 2026] [::1]:64552 Closing
+[Fri Dec 18 08:44:17 2026] [::1]:62031 Accepted
+[Fri Dec 18 08:44:17 2026] [::1]:62031 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__97f4721e_dd9a_4ef3_9b23_d775b3fea83d__2
+[Fri Dec 18 08:44:17 2026] [::1]:62031 Closing
+[Fri Dec 18 08:44:17 2026] [::1]:57322 Accepted
+[Fri Dec 18 08:44:17 2026] [::1]:57322 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__f52380b5_29d0_44f2_bc4f_8f83df37be69__3
+[Fri Dec 18 08:44:17 2026] [::1]:57322 Closing
+[Fri Dec 18 08:44:17 2026] [::1]:49943 Accepted
+[Fri Dec 18 08:44:17 2026] [::1]:49943 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__07438aca_548b_4799_8e0e_9ff08bf562ce__4
+[Fri Dec 18 08:44:17 2026] [::1]:49943 Closing
+[Fri Dec 18 08:44:17 2026] [::1]:49670 Accepted
+[Fri Dec 18 08:44:17 2026] [::1]:49670 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__f6229e63_2422_4a8f_bac6_20054da8d0ab__5
+[Fri Dec 18 08:44:17 2026] [::1]:49670 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:61876 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:61876 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__d186ad88_01fa_41ed_87e8_2afcb8047d75__0
+[Fri Dec 18 08:44:19 2026] [::1]:61876 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:52506 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:52506 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__bfe273d0_5a71_4bdf_9073_c41a26a8ada6__1
+[Fri Dec 18 08:44:19 2026] [::1]:52506 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:64514 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:64514 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__6c627773_de8e_4a60_949e_0ceb5b4b6d10__2
+[Fri Dec 18 08:44:19 2026] [::1]:64514 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:51893 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:51893 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__d953be0c_d328_404e_a673_a977487f2a07__0
+[Fri Dec 18 08:44:19 2026] [::1]:51893 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:62432 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:62432 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__34d9bc15_58d4_4c13_b20b_d47109d99406__1
+[Fri Dec 18 08:44:19 2026] [::1]:62432 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:53753 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:53753 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__193ca7ab_203a_4581_9617_ece8a935c90b__2
+[Fri Dec 18 08:44:19 2026] [::1]:53753 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:61106 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:61106 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__62360e00_b555_45ae_af70_745eae0b4360__0
+[Fri Dec 18 08:44:19 2026] [::1]:61106 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:52939 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:52939 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__02a0c32c_60b0_42e7_9e15_8085fb16e986__1
+[Fri Dec 18 08:44:19 2026] [::1]:52939 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:50096 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:50096 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__739ff3a5_631d_4cd3_8c4a_08e9b8874a90__2
+[Fri Dec 18 08:44:19 2026] [::1]:50096 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:53070 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:53070 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__e40e7b9e_fe24_49b1_93c6_e19f0358298a__0
+[Fri Dec 18 08:44:19 2026] [::1]:53070 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:64554 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:64554 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__8aa26bf2_5b69_4cda_884c_74eef2dc98b8__1
+[Fri Dec 18 08:44:19 2026] [::1]:64554 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:60896 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:60896 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__8a547e37_789f_4666_b9a9_7c97e6e1dfa4__2
+[Fri Dec 18 08:44:19 2026] [::1]:60896 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:61281 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:61281 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__094c1815_d3f6_4c42_890b_3b048cf8f7c8__0
+[Fri Dec 18 08:44:19 2026] [::1]:61281 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:62078 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:62078 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__21d0bbd1_63f4_42ce_bac3_74bc264803f1__1
+[Fri Dec 18 08:44:19 2026] [::1]:62078 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:58544 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:58544 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__5a681c3c_40bf_48fd_b66f_752d3163b65f__2
+[Fri Dec 18 08:44:19 2026] [::1]:58544 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:59617 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:59617 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__b4c47313_330b_4297_bd90_af5ed380d5a1__0
+[Fri Dec 18 08:44:19 2026] [::1]:59617 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:53034 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:53034 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__95420d2f_7c07_453c_ba17_a9cee4062196__1
+[Fri Dec 18 08:44:19 2026] [::1]:53034 Closing
+[Fri Dec 18 08:44:19 2026] [::1]:56467 Accepted
+[Fri Dec 18 08:44:19 2026] [::1]:56467 [404]: GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__d040e885_d7df_4007_ac64_d325989a3286__2
+[Fri Dec 18 08:44:19 2026] [::1]:56467 Closing
+[Fri Dec 18 08:44:22 2026] [::1]:55000 Accepted
+[Fri Dec 18 08:44:22 2026] [::1]:55000 [200]: GET /openapi.yaml
+[Fri Dec 18 08:44:22 2026] [::1]:55000 Closing
+[Fri Dec 18 08:44:22 2026] [::1]:55168 Accepted
+[Fri Dec 18 08:44:22 2026] [::1]:55168 [404]: GET /favicon.ico - No such file or directory
+[Fri Dec 18 08:44:22 2026] [::1]:55168 Closing
+[Fri Dec 18 08:44:44 2026] [::1]:53061 Accepted
+[Fri Dec 18 08:44:44 2026] [::1]:53061 [200]: GET /health
+[Fri Dec 18 08:44:44 2026] [::1]:53061 Closing
+[Fri Dec 18 08:45:53 2026] [::1]:51727 Accepted
+[Fri Dec 18 08:45:53 2026] [::1]:51727 [200]: POST /auth/login
+[Fri Dec 18 08:45:53 2026] [::1]:51727 Closing
+[Fri Dec 18 08:46:23 2026] [::1]:64510 Accepted
+[Fri Dec 18 08:46:23 2026] [::1]:64510 [200]: GET /students
+[Fri Dec 18 08:46:23 2026] [::1]:64510 Closing
+[Fri Dec 18 09:00:36 2026] [::1]:51267 Accepted
+[Fri Dec 18 09:00:36 2026] [::1]:51267 [201]: POST /students
+[Fri Dec 18 09:00:36 2026] [::1]:51267 Closing
+[Fri Dec 18 09:01:56 2026] [::1]:52135 Accepted
+[Fri Dec 18 09:01:56 2026] [::1]:52135 [401]: POST /auth/login
+[Fri Dec 18 09:01:56 2026] [::1]:52135 Closing
+[Fri Dec 18 09:02:39 2026] [::1]:53764 Accepted
+[Fri Dec 18 09:02:39 2026] [::1]:53764 [200]: POST /auth/login
+[Fri Dec 18 09:02:39 2026] [::1]:53764 Closing
+[Fri Dec 18 09:03:17 2026] [::1]:60113 Accepted
+[Fri Dec 18 09:03:17 2026] [::1]:60113 [200]: POST /auth/login
+[Fri Dec 18 09:03:17 2026] [::1]:60113 Closing
+[Fri Dec 18 09:40:57 2026] [::1]:52087 Accepted
+[Fri Dec 18 09:40:57 2026] [::1]:52087 [401]: GET /enrollments
+[Fri Dec 18 09:40:57 2026] [::1]:52087 Closing
+[Fri Dec 18 09:41:44 2026] [::1]:55477 Accepted
+[Fri Dec 18 09:41:44 2026] [::1]:55477 [401]: POST /grades
+[Fri Dec 18 09:41:44 2026] [::1]:55477 Closing
+[Fri Dec 18 10:01:17 2026] [::1]:55920 Accepted
+[Fri Dec 18 10:01:17 2026] [::1]:55920 [200]: GET /grades
+[Fri Dec 18 10:01:17 2026] [::1]:55920 Closing
+[Fri Dec 18 10:01:20 2026] [::1]:53084 Accepted
+[Fri Dec 18 10:01:20 2026] [::1]:53084 [200]: GET /grades
+[Fri Dec 18 10:01:20 2026] [::1]:53084 Closing
+[Fri Dec 18 10:02:58 2026] [::1]:52154 Accepted
+[Fri Dec 18 10:02:58 2026] SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`student_management_api`.`grades`, CONSTRAINT `grades_ibfk_1` FOREIGN KEY (`enrollment_id`) REFERENCES `enrollments` (`id`) ON DELETE CASCADE)
+[Fri Dec 18 10:02:58 2026] [::1]:52154 [500]: POST /grades
+[Fri Dec 18 10:02:58 2026] [::1]:52154 Closing
+[Fri Dec 18 10:03:55 2026] [::1]:53181 Accepted
+[Fri Dec 18 10:03:55 2026] [::1]:53181 [200]: POST /auth/login
+[Fri Dec 18 10:03:55 2026] [::1]:53181 Closing
+[Fri Dec 18 10:04:35 2026] [::1]:65472 Accepted
+[Fri Dec 18 10:04:35 2026] SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`student_management_api`.`grades`, CONSTRAINT `grades_ibfk_1` FOREIGN KEY (`enrollment_id`) REFERENCES `enrollments` (`id`) ON DELETE CASCADE)
+[Fri Dec 18 10:04:35 2026] [::1]:65472 [500]: POST /grades
+[Fri Dec 18 10:04:35 2026] [::1]:65472 Closing
+[Fri Dec 18 10:04:39 2026] [::1]:57845 Accepted
+[Fri Dec 18 10:04:39 2026] SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`student_management_api`.`grades`, CONSTRAINT `grades_ibfk_1` FOREIGN KEY (`enrollment_id`) REFERENCES `enrollments` (`id`) ON DELETE CASCADE)
+[Fri Dec 18 10:04:39 2026] [::1]:57845 [500]: POST /grades
+[Fri Dec 18 10:04:39 2026] [::1]:57845 Closing
+[Fri Dec 18 10:11:32 2026] [::1]:62144 Accepted
+[Fri Dec 18 10:11:32 2026] [::1]:62144 [201]: POST /grades
+[Fri Dec 18 10:11:32 2026] [::1]:62144 Closing
+[Fri Dec 18 10:11:57 2026] [::1]:61374 Accepted
+[Fri Dec 18 10:11:57 2026] [::1]:61374 [201]: POST /grades
+[Fri Dec 18 10:11:57 2026] [::1]:61374 Closing
